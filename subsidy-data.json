@@ -5,7 +5,7 @@
     "paymentUrl": "https://ev.or.kr/nportal/buySupprt/initSubsidyPaymentCheckAction.do",
     "priceUrl": "https://ev.or.kr/nportal/buySupprt/initPsLocalCarPirceAction.do"
   },
-  "checkedAt": "2026-12-12T05:45:57+09:00",
+  "checkedAt": "2026-12-12T19:32:01+09:00",
   "year": 2026,
   "vehicleType": "전기승용",
   "allocationBasis": "전기승용 전체",
@@ -2569,7 +2569,7 @@
       "sido": "경상남도",
       "sigungu": "하동군",
       "announced": 160,
-      "received": 146,
+      "received": 145,
       "selected": 122,
       "delivered": 122,
       "selectionRemaining": 38,
