@@ -5,7 +5,7 @@
     "paymentUrl": "https://ev.or.kr/nportal/buySupprt/initSubsidyPaymentCheckAction.do",
     "priceUrl": "https://ev.or.kr/nportal/buySupprt/initPsLocalCarPirceAction.do"
   },
-  "checkedAt": "2026-12-22T11:54:58+09:00",
+  "checkedAt": "2026-12-22T13:04:07+09:00",
   "year": 2026,
   "vehicleType": "전기승용",
   "allocationBasis": "전기승용 전체",
@@ -164,8 +164,8 @@
       "sido": "대전광역시",
       "sigungu": "대전광역시",
       "announced": 1726,
-      "received": 2346,
-      "selected": 2346,
+      "received": 2345,
+      "selected": 2345,
       "delivered": 2345,
       "selectionRemaining": 0,
       "remaining": 0,
@@ -176,11 +176,11 @@
       "applicationDeadline": "2026.07.07 18:00",
       "notice": "추경1차 1 / 추경1차 2",
       "selectionBreakdown": {
-        "general": 1438,
+        "general": 1437,
         "priority": 707,
         "taxi": 144,
         "corporate": 57,
-        "total": 2346
+        "total": 2345
       }
     },
     {
