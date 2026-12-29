@@ -5,7 +5,7 @@
     "paymentUrl": "https://ev.or.kr/nportal/buySupprt/initSubsidyPaymentCheckAction.do",
     "priceUrl": "https://ev.or.kr/nportal/buySupprt/initPsLocalCarPirceAction.do"
   },
-  "checkedAt": "2026-12-30T05:46:17+09:00",
+  "checkedAt": "2026-12-30T08:29:47+09:00",
   "year": 2026,
   "vehicleType": "전기승용",
   "allocationBasis": "전기승용 전체",
@@ -537,7 +537,7 @@
       "sido": "경기도",
       "sigungu": "파주시",
       "announced": 1640,
-      "received": 1900,
+      "received": 1899,
       "selected": 1656,
       "delivered": 1638,
       "selectionRemaining": 0,
